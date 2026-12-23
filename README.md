@@ -4,6 +4,6 @@
 
 use github actions to download www.bing.com images.
 
-last update:2026-12-22 07:08:21 UTC
+last update:2026-12-23 06:41:28 UTC
 
 all images since 2020-05-10 [here](https://github.com/counter2015/bing-daily-images/tree/master/images) 
